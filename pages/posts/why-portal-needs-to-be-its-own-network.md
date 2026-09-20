@@ -61,7 +61,7 @@ data can be reliably retrieved from the network.
 
 ## Problem 3: Resource Constrained Devices
 
-The Portal Network aims to be acccessible for resource constrained devices.
+The Portal Network aims to be accessible for resource constrained devices.
 This means that participation in our protocol must be sufficiently simple that
 low resource devices are able to participate and contribute to the protocol in
 a meaningful way.  In the general case, we lose these controls by using a

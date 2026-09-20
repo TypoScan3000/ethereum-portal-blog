@@ -22,7 +22,7 @@ The page should be a markdown file, and it should begin with the following front
 title: <title that will appear in the feed>
 date: <date posted>
 description: <short description that will appear in feed>
-tag: <theme tage>
+tag: <theme tag>
 author: < your name / handle>
 ---
 

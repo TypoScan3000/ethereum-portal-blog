@@ -10,7 +10,7 @@ author: Kolby ML (Moroz Liebl)
 A Portal Bridge is an application which takes Ethereum mainnet data from a source, feeds it into a Portal client who then injects the data into the Portal sub-networks.
 
 # What are we doing in this guide?
-We will be deploying a Portal Bridge that will feed the Portal history subnetwork with 4444s data. Currently, this refers to all pre-merge chain history data. We will feed this data into the the Portal History network, which is a Portal sub-network that stores canonical Ethereum mainnet headers, block bodies, and receipts. The Portal Bridge will be using [era1](https://github.com/ethereum/go-ethereum/pull/26621) files to source the data. These files are hosted at `https://era1.ethportal.net`.
+We will be deploying a Portal Bridge that will feed the Portal history subnetwork with 4444s data. Currently, this refers to all pre-merge chain history data. We will feed this data into the Portal History network, which is a Portal sub-network that stores canonical Ethereum mainnet headers, block bodies, and receipts. The Portal Bridge will be using [era1](https://github.com/ethereum/go-ethereum/pull/26621) files to source the data. These files are hosted at `https://era1.ethportal.net`.
 
 # Why is this useful?
 EIP-4444 relies upon alternative sources for chain history data, rather than requiring each mainnet client to store all of that data on a local disk. As one of these sources, it's vital that the Portal Network is able to consistently make this data available. While the Portal network protocol is designed to maintain this data once it's been injected, it's incredibly valuable to continuously bridge this data into the network, especially in the early stages of the network.
